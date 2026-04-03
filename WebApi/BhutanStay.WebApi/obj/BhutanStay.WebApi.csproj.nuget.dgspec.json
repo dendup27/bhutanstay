@@ -1,0 +1,799 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/WebApi/BhutanStay.WebApi/BhutanStay.WebApi.csproj": {}
+  },
+  "projects": {
+    "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/BusinessLayer/BhutanStay.Persister/BhutanStay.Persister.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/BusinessLayer/BhutanStay.Persister/BhutanStay.Persister.csproj",
+        "projectName": "BhutanStay.Persister",
+        "projectPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/BusinessLayer/BhutanStay.Persister/BhutanStay.Persister.csproj",
+        "packagesPath": "/Users/tashidendup/.nuget/packages/",
+        "outputPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/BusinessLayer/BhutanStay.Persister/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/tashidendup/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {},
+          "https://code.thimphutechpark.bt/api/v4/projects/67/packages/nuget/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.IDal/BhutanStay.IDal.csproj": {
+                "projectPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.IDal/BhutanStay.IDal.csproj"
+              },
+              "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Model/BhutanStay.Model/BhutanStay.Model.csproj": {
+                "projectPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Model/BhutanStay.Model/BhutanStay.Model.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[10.3.5, )"
+            },
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[7.0.0, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[7.0.0, )"
+            },
+            "Microsoft.Extensions.Localization.Abstractions": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.414/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Context/BhutanStay.Db/BhutanStay.Db.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Context/BhutanStay.Db/BhutanStay.Db.csproj",
+        "projectName": "BhutanStay.Db",
+        "projectPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Context/BhutanStay.Db/BhutanStay.Db.csproj",
+        "packagesPath": "/Users/tashidendup/.nuget/packages/",
+        "outputPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Context/BhutanStay.Db/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/tashidendup/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {},
+          "https://code.thimphutechpark.bt/api/v4/projects/67/packages/nuget/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Identity": {
+              "target": "Package",
+              "version": "[2.2.0, )"
+            },
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[6.0.35, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[6.0.35, )"
+            },
+            "Microsoft.EntityFrameworkCore.Relational": {
+              "target": "Package",
+              "version": "[6.0.35, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[6.0.35, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[6.0.29, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.414/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.Dal/BhutanStay.Dal.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.Dal/BhutanStay.Dal.csproj",
+        "projectName": "BhutanStay.Dal",
+        "projectPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.Dal/BhutanStay.Dal.csproj",
+        "packagesPath": "/Users/tashidendup/.nuget/packages/",
+        "outputPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.Dal/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/tashidendup/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {},
+          "https://code.thimphutechpark.bt/api/v4/projects/67/packages/nuget/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Context/BhutanStay.Db/BhutanStay.Db.csproj": {
+                "projectPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Context/BhutanStay.Db/BhutanStay.Db.csproj"
+              },
+              "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.IDal/BhutanStay.IDal.csproj": {
+                "projectPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.IDal/BhutanStay.IDal.csproj"
+              },
+              "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Utility/BhutanStay.Utility/BhutanStay.Utility.csproj": {
+                "projectPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Utility/BhutanStay.Utility/BhutanStay.Utility.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[6.0.35, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "Microsoft.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "Microsoft.Extensions.DependencyInjection": {
+              "target": "Package",
+              "version": "[6.0.1, )"
+            },
+            "Npgsql": {
+              "target": "Package",
+              "version": "[6.0.11, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[6.0.29, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.414/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.IDal/BhutanStay.IDal.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.IDal/BhutanStay.IDal.csproj",
+        "projectName": "BhutanStay.IDal",
+        "projectPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.IDal/BhutanStay.IDal.csproj",
+        "packagesPath": "/Users/tashidendup/.nuget/packages/",
+        "outputPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.IDal/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/tashidendup/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {},
+          "https://code.thimphutechpark.bt/api/v4/projects/67/packages/nuget/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Utility/BhutanStay.Utility/BhutanStay.Utility.csproj": {
+                "projectPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Utility/BhutanStay.Utility/BhutanStay.Utility.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "System.Configuration.ConfigurationManager": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.414/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Model/BhutanStay.Model/BhutanStay.Model.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Model/BhutanStay.Model/BhutanStay.Model.csproj",
+        "projectName": "BhutanStay.Model",
+        "projectPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Model/BhutanStay.Model/BhutanStay.Model.csproj",
+        "packagesPath": "/Users/tashidendup/.nuget/packages/",
+        "outputPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Model/BhutanStay.Model/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/tashidendup/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {},
+          "https://code.thimphutechpark.bt/api/v4/projects/67/packages/nuget/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Utility/BhutanStay.Utility/BhutanStay.Utility.csproj": {
+                "projectPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Utility/BhutanStay.Utility/BhutanStay.Utility.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FluentValidation.AspNetCore": {
+              "target": "Package",
+              "version": "[10.3.5, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[7.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.414/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Security/BhutanStay.Security/BhutanStay.Security.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Security/BhutanStay.Security/BhutanStay.Security.csproj",
+        "projectName": "BhutanStay.Security",
+        "projectPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Security/BhutanStay.Security/BhutanStay.Security.csproj",
+        "packagesPath": "/Users/tashidendup/.nuget/packages/",
+        "outputPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Security/BhutanStay.Security/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/tashidendup/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {},
+          "https://code.thimphutechpark.bt/api/v4/projects/67/packages/nuget/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/BusinessLayer/BhutanStay.Persister/BhutanStay.Persister.csproj": {
+                "projectPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/BusinessLayer/BhutanStay.Persister/BhutanStay.Persister.csproj"
+              },
+              "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Model/BhutanStay.Model/BhutanStay.Model.csproj": {
+                "projectPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Model/BhutanStay.Model/BhutanStay.Model.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "Microsoft.AspNetCore.Mvc.Core": {
+              "target": "Package",
+              "version": "[2.2.5, )"
+            },
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[7.0.0, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[7.0.0, )"
+            },
+            "Microsoft.IdentityModel.Tokens": {
+              "target": "Package",
+              "version": "[6.34.0, )"
+            },
+            "Obfuscar": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[2.2.33, )"
+            },
+            "Swashbuckle.AspNetCore.Swagger": {
+              "target": "Package",
+              "version": "[6.4.0, )"
+            },
+            "Swashbuckle.AspNetCore.SwaggerGen": {
+              "target": "Package",
+              "version": "[6.4.0, )"
+            },
+            "Swashbuckle.AspNetCore.SwaggerUI": {
+              "target": "Package",
+              "version": "[6.4.0, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[6.34.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.414/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Utility/BhutanStay.Utility/BhutanStay.Utility.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Utility/BhutanStay.Utility/BhutanStay.Utility.csproj",
+        "projectName": "BhutanStay.Utility",
+        "projectPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Utility/BhutanStay.Utility/BhutanStay.Utility.csproj",
+        "packagesPath": "/Users/tashidendup/.nuget/packages/",
+        "outputPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Utility/BhutanStay.Utility/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/tashidendup/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {},
+          "https://code.thimphutechpark.bt/api/v4/projects/67/packages/nuget/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "Microsoft.AspNetCore.Mvc.Core": {
+              "target": "Package",
+              "version": "[2.2.5, )"
+            },
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[7.0.0, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[7.0.0, )"
+            },
+            "Microsoft.IdentityModel.Tokens": {
+              "target": "Package",
+              "version": "[6.34.0, )"
+            },
+            "Obfuscar": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[2.2.33, )"
+            },
+            "Swashbuckle.AspNetCore.Swagger": {
+              "target": "Package",
+              "version": "[6.4.0, )"
+            },
+            "Swashbuckle.AspNetCore.SwaggerGen": {
+              "target": "Package",
+              "version": "[6.4.0, )"
+            },
+            "Swashbuckle.AspNetCore.SwaggerUI": {
+              "target": "Package",
+              "version": "[6.4.0, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[6.34.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.414/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/WebApi/BhutanStay.WebApi/BhutanStay.WebApi.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/WebApi/BhutanStay.WebApi/BhutanStay.WebApi.csproj",
+        "projectName": "BhutanStay.WebApi",
+        "projectPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/WebApi/BhutanStay.WebApi/BhutanStay.WebApi.csproj",
+        "packagesPath": "/Users/tashidendup/.nuget/packages/",
+        "outputPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/WebApi/BhutanStay.WebApi/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/tashidendup/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {},
+          "https://code.thimphutechpark.bt/api/v4/projects/67/packages/nuget/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/BusinessLayer/BhutanStay.Persister/BhutanStay.Persister.csproj": {
+                "projectPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/BusinessLayer/BhutanStay.Persister/BhutanStay.Persister.csproj"
+              },
+              "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Context/BhutanStay.Db/BhutanStay.Db.csproj": {
+                "projectPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Context/BhutanStay.Db/BhutanStay.Db.csproj"
+              },
+              "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.Dal/BhutanStay.Dal.csproj": {
+                "projectPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.Dal/BhutanStay.Dal.csproj"
+              },
+              "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.IDal/BhutanStay.IDal.csproj": {
+                "projectPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.IDal/BhutanStay.IDal.csproj"
+              },
+              "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Model/BhutanStay.Model/BhutanStay.Model.csproj": {
+                "projectPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Model/BhutanStay.Model/BhutanStay.Model.csproj"
+              },
+              "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Security/BhutanStay.Security/BhutanStay.Security.csproj": {
+                "projectPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Security/BhutanStay.Security/BhutanStay.Security.csproj"
+              },
+              "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Utility/BhutanStay.Utility/BhutanStay.Utility.csproj": {
+                "projectPath": "/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Utility/BhutanStay.Utility/BhutanStay.Utility.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AspNetCore.HealthChecks.UI.Client": {
+              "target": "Package",
+              "version": "[6.0.2, )"
+            },
+            "FluentValidation.AspNetCore": {
+              "target": "Package",
+              "version": "[10.3.5, )"
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "Microsoft.AspNetCore.Identity": {
+              "target": "Package",
+              "version": "[2.2.0, )"
+            },
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[6.0.35, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[7.0.0, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[7.0.0, )"
+            },
+            "Microsoft.IdentityModel.Tokens": {
+              "target": "Package",
+              "version": "[6.34.0, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.1, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[6.0.29, )"
+            },
+            "Serilog.AspNetCore": {
+              "target": "Package",
+              "version": "[4.1.0, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.2.3, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[6.34.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.414/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

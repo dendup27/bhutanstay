@@ -1,0 +1,14 @@
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Context/BhutanStay.Db/bin/Debug/net8.0/BhutanStay.Db.deps.json
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Context/BhutanStay.Db/bin/Debug/net8.0/BhutanStay.Db.runtimeconfig.json
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Context/BhutanStay.Db/bin/Debug/net8.0/BhutanStay.Db.dll
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Context/BhutanStay.Db/bin/Debug/net8.0/BhutanStay.Db.pdb
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Context/BhutanStay.Db/obj/Debug/net8.0/BhutanStay.Db.csproj.AssemblyReference.cache
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Context/BhutanStay.Db/obj/Debug/net8.0/BhutanStay.Db.GeneratedMSBuildEditorConfig.editorconfig
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Context/BhutanStay.Db/obj/Debug/net8.0/BhutanStay.Db.AssemblyInfoInputs.cache
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Context/BhutanStay.Db/obj/Debug/net8.0/BhutanStay.Db.AssemblyInfo.cs
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Context/BhutanStay.Db/obj/Debug/net8.0/BhutanStay.Db.csproj.CoreCompileInputs.cache
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Context/BhutanStay.Db/obj/Debug/net8.0/BhutanStay.Db.dll
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Context/BhutanStay.Db/obj/Debug/net8.0/refint/BhutanStay.Db.dll
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Context/BhutanStay.Db/obj/Debug/net8.0/BhutanStay.Db.pdb
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Context/BhutanStay.Db/obj/Debug/net8.0/BhutanStay.Db.genruntimeconfig.cache
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Context/BhutanStay.Db/obj/Debug/net8.0/ref/BhutanStay.Db.dll

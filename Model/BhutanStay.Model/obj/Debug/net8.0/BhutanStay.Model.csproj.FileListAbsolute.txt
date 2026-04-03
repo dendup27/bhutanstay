@@ -1,0 +1,15 @@
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Model/BhutanStay.Model/bin/Debug/net8.0/BhutanStay.Model.deps.json
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Model/BhutanStay.Model/bin/Debug/net8.0/BhutanStay.Model.dll
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Model/BhutanStay.Model/bin/Debug/net8.0/BhutanStay.Model.pdb
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Model/BhutanStay.Model/bin/Debug/net8.0/BhutanStay.Utility.dll
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Model/BhutanStay.Model/bin/Debug/net8.0/BhutanStay.Utility.pdb
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Model/BhutanStay.Model/obj/Debug/net8.0/BhutanStay.Model.csproj.AssemblyReference.cache
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Model/BhutanStay.Model/obj/Debug/net8.0/BhutanStay.Model.GeneratedMSBuildEditorConfig.editorconfig
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Model/BhutanStay.Model/obj/Debug/net8.0/BhutanStay.Model.AssemblyInfoInputs.cache
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Model/BhutanStay.Model/obj/Debug/net8.0/BhutanStay.Model.AssemblyInfo.cs
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Model/BhutanStay.Model/obj/Debug/net8.0/BhutanStay.Model.csproj.CoreCompileInputs.cache
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Model/BhutanStay.Model/obj/Debug/net8.0/BhutanSt.09B9FED0.Up2Date
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Model/BhutanStay.Model/obj/Debug/net8.0/BhutanStay.Model.dll
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Model/BhutanStay.Model/obj/Debug/net8.0/refint/BhutanStay.Model.dll
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Model/BhutanStay.Model/obj/Debug/net8.0/BhutanStay.Model.pdb
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/Model/BhutanStay.Model/obj/Debug/net8.0/ref/BhutanStay.Model.dll

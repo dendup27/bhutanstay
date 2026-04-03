@@ -1,0 +1,15 @@
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.IDal/bin/Release/net8.0/BhutanStay.IDal.deps.json
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.IDal/bin/Release/net8.0/BhutanStay.IDal.dll
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.IDal/bin/Release/net8.0/BhutanStay.IDal.pdb
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.IDal/bin/Release/net8.0/BhutanStay.Utility.dll
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.IDal/bin/Release/net8.0/BhutanStay.Utility.pdb
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.IDal/obj/Release/net8.0/BhutanStay.IDal.csproj.AssemblyReference.cache
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.IDal/obj/Release/net8.0/BhutanStay.IDal.GeneratedMSBuildEditorConfig.editorconfig
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.IDal/obj/Release/net8.0/BhutanStay.IDal.AssemblyInfoInputs.cache
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.IDal/obj/Release/net8.0/BhutanStay.IDal.AssemblyInfo.cs
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.IDal/obj/Release/net8.0/BhutanStay.IDal.csproj.CoreCompileInputs.cache
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.IDal/obj/Release/net8.0/BhutanSt.683ED461.Up2Date
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.IDal/obj/Release/net8.0/BhutanStay.IDal.dll
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.IDal/obj/Release/net8.0/refint/BhutanStay.IDal.dll
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.IDal/obj/Release/net8.0/BhutanStay.IDal.pdb
+/Users/tashidendup/Bhutan Stay Project/Backend/bhutanstay/DataLayer/BhutanStay.IDal/obj/Release/net8.0/ref/BhutanStay.IDal.dll
